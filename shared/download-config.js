@@ -1,7 +1,7 @@
 window.GOOD_FOOD_DOWNLOAD_CONFIG = {
   appName: "Good Food Pro Customer",
   apkFileName: "GoodFoods.apk",
-  baseUrl: "https://fromcm.com",
+  baseUrl: "https://good-foods.digitaldienste.fr",
   downloadsPath: "/downloads",
   pageTitle: "Install Good Food Pro Customer on Android",
   pageSubtitle:

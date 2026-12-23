@@ -1,6 +1,6 @@
 window.GOOD_FOOD_WEB_DEMO_CONFIG = {
   appName: "Good Food Pro Restaurant",
-  demoUrl: "https://fromcm.com/demo/restaurant/",
+  demoUrl: "https://good-foods.digitaldienste.fr/demo/restaurant/",
   demoPath: "/demo/restaurant/",
   pageTitle: "Restaurant web demo (mobile)",
   pageSubtitle:
